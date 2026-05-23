@@ -1,0 +1,118 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  background: linear-gradient(to bottom, #ffd6e0, #fff0f5);
+  overflow:hidden;
+  text-align:center;
+  height:100vh;
+}
+
+h1{
+  margin-top:15px;
+  color:#ff4d6d;
+  font-size:3rem;
+}
+
+#scoreText{
+  color:#ff4d6d;
+  font-size:1.5rem;
+  margin-top:5px;
+}
+
+#game{
+  position:relative;
+  width:100vw;
+  height:85vh;
+  overflow:hidden;
+}
+
+#player{
+  position:absolute;
+  bottom:20px;
+  left:50%;
+  transform:translateX(-50%);
+  width:90px;
+  height:25px;
+  background:#ff4d6d;
+  border-radius:20px;
+  box-shadow:0 0 15px rgba(255,77,109,0.6);
+}
+
+.heart{
+  position:absolute;
+  font-size:2rem;
+  user-select:none;
+}
+
+#popup{
+  position:fixed;
+  top:50%;
+  left:50%;
+  transform:translate(-50%, -50%);
+  background:white;
+  width:90%;
+  max-width:400px;
+  padding:25px;
+  border-radius:25px;
+  box-shadow:0 0 40px rgba(0,0,0,0.2);
+  z-index:100;
+}
+
+.hidden{
+  display:none;
+}
+
+.gallery{
+  display:flex;
+  justify-content:center;
+  margin-bottom:20px;
+}
+
+.popup-img{
+  width:220px;
+  height:300px;
+  object-fit:cover;
+  border-radius:20px;
+  box-shadow:0 0 15px rgba(0,0,0,0.15);
+  display:none;
+}
+
+#popupText{
+  font-size:1.3rem;
+  color:#ff4d6d;
+  margin-bottom:20px;
+}
+
+button{
+  border:none;
+  padding:14px 28px;
+  border-radius:15px;
+  background:#ff4d6d;
+  color:white;
+  font-size:1rem;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  background:#ff2e57;
+  transform:scale(1.05);
+}
+
+@media(max-width:700px){
+
+  h1{
+    font-size:2rem;
+  }
+
+  .popup-img{
+    width:170px;
+    height:240px;
+  }
+
+}
